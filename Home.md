@@ -24,7 +24,7 @@ specifies that configuration loading should output debug informaiton
   * For each of this configuration, you can start the line with the character '-' in order to specify that you don't want to   track this entry. Example: <code>-com.test.Test.remove(int)</code> will not track the method 'remove(int)' from class 'com.test.Test'
   * For each of this configuration, you can start the line with the character '#' in order to specify that you want to track parameters for this entry. Example: <code>#com.test.Test.remove(int)</code> will track the method 'remove(int)' from class 'com.test.Test' and the parameter value from type 'int' will be tracked also
 
-Config file example:
+# Config file example:
 ```
  // output file
  :/tmp/stats.json
@@ -36,7 +36,10 @@ Config file example:
  \-com.mypackage.dao.MyDao.create\*()
 ```
 
-Next steps
+# Gui
+![](https://raw.githubusercontent.com/PixelDuck/javaperfagent/master/wiki/perfagentgui.png)
+
+# Next steps
 * implements on GUI auto expand when selecting a root node
 * implements on GUI a field to search on name or on time spent
 * implements output to http socket, create a socket listener collector
