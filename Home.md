@@ -36,6 +36,18 @@ specifies that configuration loading should output debug informaiton
  -com.mypackage.dao.MyDao.create*()
 ```
 
+# adding agent
+Just add following properties to your program. Notice that you may adjust path to the jar file and path to the config file (in this case, the path to the config file is test.cfg)
+```
+-javaagent:JavaPerfAgent-0.0.1-SNAPSHOT-jar-with-dependencies.jar=test.cfg -XX:-UseSplitVerifier 
+```
+
+# starting GUI
+Just launch the command below. Notice that you may add more memory depending on the size of your output file.
+```
+java -jar JavaPerfAgent-0.0.1-SNAPSHOT-jar-with-dependencies.jar -Xmx512m
+```
+
 # Gui
 ![](https://raw.githubusercontent.com/PixelDuck/javaperfagent/master/wiki/perfagentgui.png)
 
