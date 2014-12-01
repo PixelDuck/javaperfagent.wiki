@@ -47,8 +47,9 @@ Just launch the command below. Notice that you may add more memory depending on 
 ```
 java -jar JavaPerfAgent-0.0.1-SNAPSHOT-jar-with-dependencies.jar -Xmx512m
 ```
-
-# Gui
+To use the GUI, click on the "open menu and select your output file". Recent files are saved on preferences so you can easily an output fiel which has been updated since last opening.
+The GUI will list all root calls from the oldest to the latest recorded. You can expand a node to see sub calls.
+ 
 ![](https://raw.githubusercontent.com/PixelDuck/javaperfagent/master/wiki/perfagentgui.png)
 
 # Next steps
