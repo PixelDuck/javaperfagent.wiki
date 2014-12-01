@@ -31,9 +31,9 @@ specifies that configuration loading should output debug informaiton
  // options
  $minRootTimeToTrackInMicros=200
  // classes and methods to track
- \+com.mypackage.\*
- \#com.mypackage.service.\*
- \-com.mypackage.dao.MyDao.create\*()
+ +com.mypackage.*
+ #com.mypackage.service.*
+ -com.mypackage.dao.MyDao.create*()
 ```
 
 # Gui
