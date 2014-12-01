@@ -7,6 +7,7 @@ Configuration file is a simple text file:
 * If line starts with '//' then this is a comment line
 * You should specify where to write results with a line starting with ':' followed by the path to the config file. Example:
 <code>:/tmp/stats.json</code>
+If the file ends with '+', results will be appended at the end of file otherwise, file is overwrite each time the agent is launched.
 * You can add some options starting with the character '$'. Options available are:
   * <code>$minRootTimeToTrackInMicros=<TIME IN microseconds></code>
 specifies the minimum time for the root tracker to match in order to log results from this method
