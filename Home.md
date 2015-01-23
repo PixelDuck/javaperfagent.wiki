@@ -17,6 +17,8 @@ specifies the minimum time to match for a subcall in order to log results from t
 specifies that parameters should be tracked
   * <code>$debugConfigFile</code>
 specifies that configuration loading should output debug informaiton
+  * <code>$stopLoggingResultsOnLowDiskSpace=<SIZE IN MB></code>
+Track free space on the file system. If the limit is reached, the agent stop logging information until enough free space is available.
 * You should add some classes or methods to track with: 
   * A full class name (means package with class name) starting with '+'. for example:
   <code>+java.util.ArrayList</code>
