@@ -9,7 +9,7 @@ Configuration file is a simple text file:
 <code>:/tmp/stats.json</code>
 If the file ends with '+', results will be appended at the end of file otherwise, file is overwrite each time the agent is launched.
 * You can add some options starting with the character '$'. Options available are:
-  * <code>$minRootTimeToTrackInMicros=<TIME IN microseconds></code>
+  * <code>$minRootTimeToTrackInMicros=TIME_IN_MICROSEC</code>
 specifies the minimum time for the root tracker to match in order to log results from this method
   * <code>$minTimeToTrackInMicros=<TIME IN microseconds></code>
 specifies the minimum time to match for a subcall in order to log results from this method
@@ -17,7 +17,7 @@ specifies the minimum time to match for a subcall in order to log results from t
 specifies that parameters should be tracked
   * <code>$debugConfigFile</code>
 specifies that configuration loading should output debug informaiton
-  * <code>$stopLoggingResultsOnLowDiskSpace=<SIZE IN MB></code>
+  * <code>$stopLoggingResultsOnLowDiskSpace=SIZE_IN_MB</code>
 Track free space on the file system. If the limit is reached, the agent stop logging information until enough free space is available.
 * You should add some classes or methods to track with: 
   * A full class name (means package with class name) starting with '+'. for example:
