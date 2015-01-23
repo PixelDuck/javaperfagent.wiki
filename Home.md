@@ -11,7 +11,7 @@ If the file ends with '+', results will be appended at the end of file otherwise
 * You can add some options starting with the character '$'. Options available are:
   * <code>$minRootTimeToTrackInMicros=TIME_IN_MICROSEC</code>
 specifies the minimum time for the root tracker to match in order to log results from this method
-  * <code>$minTimeToTrackInMicros=<TIME IN microseconds></code>
+  * <code>$minTimeToTrackInMicros=TIME_IN_MICROSEC</code>
 specifies the minimum time to match for a subcall in order to log results from this method
   * <code>$trackParameters</code>
 specifies that parameters should be tracked
