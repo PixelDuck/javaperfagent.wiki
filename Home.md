@@ -52,9 +52,9 @@ java -jar JavaPerfAgent-0.0.1-SNAPSHOT-jar-with-dependencies.jar -Xmx512m
 ```
 To use the GUI, click on the "open menu and select your output file". Recent files are saved on preferences so you can easily an output fiel which has been updated since last opening.
 The GUI will list all root calls from the oldest to the latest recorded. You can expand a node to see sub calls.
+![](https://raw.githubusercontent.com/PixelDuck/javaperfagent/master/wiki/perfagentgui.png)
 
 The Old swing GUI is still there but is no more maintained in profit of the WebGUI.
-![](https://raw.githubusercontent.com/PixelDuck/javaperfagent/master/wiki/perfagentgui.png)
 
 # Next steps
 * have new option to block any records when a method is called (useful to avoid tracking deep)
