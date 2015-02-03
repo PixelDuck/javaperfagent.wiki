@@ -42,7 +42,7 @@ Track free space on the file system. If the limit is reached, the agent stop log
 # adding agent
 Just add following properties to your program. Notice that you may adjust path to the jar file and path to the config file (in this case, the path to the config file is test.cfg)
 ```
--javaagent:JavaPerfAgent-0.0.1-SNAPSHOT-jar-with-dependencies.jar=test.cfg -XX:-UseSplitVerifier 
+-javaagent:JavaPerfAgent-0.2.0-SNAPSHOT-jar-with-dependencies.jar=test.cfg -XX:-UseSplitVerifier 
 ```
 
 # starting GUI
