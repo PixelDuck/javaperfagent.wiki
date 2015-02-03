@@ -50,15 +50,15 @@ Just launch the command below. Notice that you may add more memory depending on 
 ```
 java -jar JavaPerfAgent-0.2.0-SNAPSHOT-jar-with-dependencies.jar -Xmx512m
 ```
-An HTTP server will be started and will listen port 5000 (http://localhost:5000) and a web gui will be opened automatically in your default browser. You can use the program option '''-no-auto-open''' to avoid opening automatically the browser.
+An HTTP server will be started and will listen port 5000 (http://localhost:5000) and a web gui will be opened automatically in your default browser. You can use the program option ```-no-auto-open``` to avoid opening automatically the browser.
 Recent files are saved on preferences so you can easily an output fiel which has been updated since last opening.
 The GUI will list all root calls from the oldest to the latest recorded. You can expand a node to see sub calls.
 ![](https://raw.githubusercontent.com/PixelDuck/javaperfagent/master/wiki/perfagentgui.png)
 
 The Old swing GUI is still there but is no more maintained in profit of the WebGUI.
-'''
+```
 java -cp JavaPerfAgent-0.2.0-SNAPSHOT-jar-with-dependencies.jar PerfAgentGUI
-'''
+```
 
 # Next steps
 * implements on GUI a field to search on name or on time spent
